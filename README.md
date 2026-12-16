@@ -15,4 +15,4 @@ Both are free and open source (AGPL-3.0). Bug reports and ideas are welcome in e
 
 - **Tested against real Zotero.** Every push runs lint, a build and the test suite in CI, on Linux (Zotero release and beta) and on Windows.
 - **AI agents, with written rules.** I develop with AI coding agents. Each repository has a `CLAUDE.md` with the project rules the agents follow, and `docs/` keeps the handoff notes.
-- **Small, explained changes.** Commits follow Conventional Commits and say why a change was made, not only what changed.
+- **Small, labelled changes.** Commits follow the Conventional Commits format.
