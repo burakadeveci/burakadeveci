@@ -14,5 +14,6 @@ Both are free and open source (AGPL-3.0). Bug reports and ideas are welcome in e
 #### How I work
 
 - **Tested against real Zotero.** Every push runs lint, a build and the test suite in CI, on Linux (Zotero release and beta) and on Windows.
-- **AI agents, with written rules.** I develop with AI coding agents. Each repository has a `CLAUDE.md` with the project rules the agents follow, and `docs/` keeps the handoff notes.
+- **AI agents, with written rules.** I develop with AI coding agents. Each repository has an `AGENTS.md` with the project rules, the checks to run before a change is done and the steps for recurring work such as releases.
+- **Decisions on record.** Each README has a "Design decisions" section: what was chosen, what was dropped and why.
 - **Small, labelled changes.** Commits follow the Conventional Commits format.
